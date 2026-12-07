@@ -1,0 +1,9 @@
+name: ongojisin
+services:
+  app:
+    project: .
+    host: containerapp
+    language: python
+    docker:
+      path: ./Dockerfile
+      remoteBuild: true
